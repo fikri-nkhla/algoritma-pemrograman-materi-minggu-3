@@ -1,2 +1,3 @@
-# algoritma-pemrograman-materi-minggu-3
-week 3 alpro
+Nama : Fikri Nakhlah Rafi
+NIM : 22615023 
+kelas : A/STI
